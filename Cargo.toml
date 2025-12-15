@@ -1,0 +1,10 @@
+[package]
+name = "skefet"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sysinfo = "0.32"
+crossterm = "0.28"
+rand = "0.8"
+whoami = "1.5"
